@@ -53,15 +53,23 @@ Na sua cópia, abra este README, clique no lápis (**Edit this file**) e role at
 Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal nos textos e nos prints.
 
 ### Minha Tarefa Real
-
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Escolhi a tarefa de sintetizar materiais densos e preparar guias de estudo semanais para as disciplinas da faculdade (como leitura de artigos acadêmicos, slides de aula e capítulos de livros). Ela vale a pena porque se repete toda semana em várias matérias diferentes, consome muito tempo na triagem do que é mais importante e, sem um método claro, acaba gerando revisões passivas e pouco eficientes antes das provas.
 
 ### Meus Atalhos
 
 _Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+Quero pesquisar sobre  psicologia organizacional para entender melhor a diciplina para o meu curso na faculdade de Administração.
+
+1. Explique o tema de forma clara.
+2. Separe fatos, interpretações e pontos ainda incertos.
+3. Quando a resposta depender de informação externa ou atual, busque e apresente fontes.
+4. Mostre quais evidências sustentam as principais afirmações.
+5. Sinalize divergências entre fontes quando existirem.
+6. Ao final, resuma o que está bem sustentado e o que ainda precisa ser verificado.
+
+Formato desejado: [resumo / tabela / tópicos / comparação]
 ```
 
 ```text
@@ -71,17 +79,33 @@ Cole aqui o seu segundo atalho, já adaptado.
 ### Minha Delegação
 
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+OBJETIVO
+Preciso de alguns exercicios para que eu consiga fixar a materia estudada.
+
+CONTEXTO
+Estou cursando a faculdade de administração e no momento estudando psicologia organizacional, entre outras matérias. Após ler todo o conteúdo formecido, preciso que crie 10 exercícios sobre a matéria apresentada.
+
+RECURSOS
+Utilize preferencialmente os conteúdos de profrssores acadêmicos.
+
+LIMITES
+Não inventar nenhuma informação.
+
+SUCESSO
+Após finalizar a tarefa traga os sites e autores de knde retirou a informação.
+Antes de começar, mostre como pretende realizar essa tarefa.
 ```
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+<img width="1600" height="2560" alt="Screenshot_20261213_170218_Chrome" src="https://github.com/user-attachments/assets/b2035b0e-31a4-447b-a48e-0ca803aa59a6" />
+Não foi preciso fazer ajustes. Como o pedido de delegação já estava bem estruturado com objetivo, limites e critérios claros, o plano proposto pela IA veio exatamente alinhado com a minha necessidade de estudo, então apenas aprovei a execução para gerar o guia completo, que ficou ótimo.
 
 ### O Resultado
-
-_Cole o print do resultado e conte como você conferiu antes de usar._
+<img width="1600" height="2560" alt="Screenshot_20261213_170546_Chrome" src="https://github.com/user-attachments/assets/be118232-8ef8-4194-a8f8-cd5d55fd29ce" />
+Conferência com a fonte original: Comparei as definições geradas pela IA com os slides oficiais do professor e a bibliografia indicada no plano de ensino para garantir que nenhum termo técnico teve seu sentido alterado.
+Validação de exemplos: Verifiquei se as analogias criadas realmente faziam sentido dentro do rigor acadêmico da disciplina.
+Teste prático: Respondi às perguntas do checklist sem consultar o material para confirmar se o guia realmente gerou entendimento real e não apenas a sensação de familiaridade com o texto.
 
 ### Como Foi para Você
-
-_Conte em poucas linhas o que mudou no seu dia a dia._
+Usar o kit mudou a forma como eu encaro a IA nos estudos: em vez de pedir "resuma este texto" e receber uma resposta genérica, passei a estruturar pedidos com critérios claros e exigir um plano antes da execução. Isso reduziu bastante o tempo que eu gastava tentando decifrar materiais densos sozinho e transformou minhas sessões de estudo em revisões muito mais ativas, organizadas e confiáveis.
